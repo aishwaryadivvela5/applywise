@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applications | ApplyWise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">ApplyWise</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="applications.html">Applications</a>
+    </nav>
+</header>
+
+<section class="features">
+    <h2>My Job Applications</h2>
+    <p>Manage and track your career opportunities.</p>
+
+    <!-- Dashboard -->
+    <div class="dashboard">
+        <div class="stat-card">
+            <h3>Total</h3>
+            <p id="totalCount">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Applied</h3>
+            <p id="appliedCount">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Interview</h3>
+            <p id="interviewCount">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Selected</h3>
+            <p id="selectedCount">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Rejected</h3>
+            <p id="rejectedCount">0</p>
+        </div>
+    </div>
+
+    <!-- Application Form -->
+    <div class="card">
+        <h3 id="formTitle">Add New Application</h3>
+
+      <form id="applicationForm">
+
+    <input id="companyName"  type="text" id="companyName"
+        placeholder="Enter company name" required>
+    <input id="jobRole"  type="text" id="jobRole"
+        placeholder="Enter job role" required>
+    <input id="applicationDate" type="date" required>
+
+    <select id="applicationStatus">
+        <option value="Applied">Applied</option>
+        <option value="Interview">Interview</option>
+        <option value="Selected">Selected</option>
+        <option value="Rejected">Rejected</option>
+    </select>
+
+    <button type="submit" id="addApplicationBtn">
+        Add Application
+    </button>
+
+</form>
+    </div>
+
+    <!-- Search and Filter -->
+    <div class="search-filter">
+        <input type="search" id="searchInput"
+               placeholder="Search company or job role...">
+
+        <select id="filterStatus">
+            <option value="All">All Applications</option>
+            <option value="Applied">Applied</option>
+            <option value="Interview">Interview</option>
+            <option value="Selected">Selected</option>
+            <option value="Rejected">Rejected</option>
+        </select>
+    </div>
+
+    <!-- Applications List -->
+    <h2>My Applications</h2>
+    <div id="applicationList"></div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+<footer class="app-footer">
+    <p>© 2026 ApplyWise. All Rights Reserved.</p>
+    <p>
+        Designed & Developed by
+        <strong>Aishwarya Divvela</strong>
+    </p>
+</footer>
